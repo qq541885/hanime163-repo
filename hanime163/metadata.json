@@ -1,0 +1,9 @@
+{
+    "id": "com.penmods.hanime163",
+    "name": "H动画",
+    "version": "1.0.0",
+    "author": "Xs",
+    "description": "hanime163 客户端：列表、搜索、详情、内置播放器。视频走页面里的 mp4 直链，播放前实时取新签名。",
+    "icon": "qrc:/images/home/home-plugin.png",
+    "main_qml": "main.qml"
+}
